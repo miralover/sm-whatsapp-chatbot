@@ -1,0 +1,1 @@
+The project is for imbeding a software to whatsapp. Use rag to retreive all the information of the merchant. Then reply to customers immediately. 
